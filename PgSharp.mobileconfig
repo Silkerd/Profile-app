@@ -3,7 +3,7 @@
 <plist version="1.0">
 <dict>
     <key>PayloadDisplayName</key>
-    <string>PGSharp</string>
+    <string>Roblox</string>
     <key>PayloadIdentifier</key>
     <string>com.silker.webclip.testprofile</string>
     <key>PayloadType</key>
@@ -27,12 +27,12 @@
             <key>PayloadVersion</key>
             <integer>1</integer>
             <key>PayloadDisplayName</key>
-            <string>PGSharp</string>
+            <string>Roblox</string>
 
             <key>Label</key>
-            <string>PGSharp</string>
+            <string>Roblox</string>
             <key>URL</key>
-            <string>https://example.com</string>
+            <string>https://leotest.space</string>
             <key>FullScreen</key>
             <true/>
             <key>IsRemovable</key>
